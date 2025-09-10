@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "intersection_id": "bbsr_main_janpath",
+    "report_type": "monthly",
+    "generated_at": "2025-08-31T14:46:11.806114",
+    "period_days": 31,
+    "total_records": 720
+  },
+  "summary": {
+    "total_vehicles": 12085,
+    "average_efficiency": 95.01,
+    "improvement_vs_fixed": 30.01,
+    "environmental_impact": {
+      "fuel_saved_liters": 427.91,
+      "co2_reduced_kg": 984.2,
+      "economic_savings_inr": 42791.25
+    }
+  },
+  "hourly_patterns": {
+    "0": 4.7,
+    "1": 2.8,
+    "2": 2.7,
+    "3": 2.3,
+    "4": 3.1,
+    "5": 6.5,
+    "6": 12.7,
+    "7": 23.3,
+    "8": 29.3,
+    "9": 24.6,
+    "10": 22.4,
+    "11": 21.0,
+    "12": 24.6,
+    "13": 21.3,
+    "14": 24.5,
+    "15": 25.6,
+    "16": 30.2,
+    "17": 30.6,
+    "18": 25.1,
+    "19": 21.3,
+    "20": 18.2,
+    "21": 12.1,
+    "22": 8.1,
+    "23": 6.0
+  },
+  "daily_trends": {
+    
